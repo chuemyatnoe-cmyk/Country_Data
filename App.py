@@ -1,8 +1,6 @@
 import streamlit as st
 import pandas as pd
 import numpy as np
-import joblib
-import os
 
 
 # folder where app.py is saved (so the files are found from any working folder)
